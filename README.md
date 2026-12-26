@@ -144,9 +144,9 @@ Mean Latency:          5.3 ms
 
 ---
 
-## 💌 Contact
+<!-- ## 💌 Contact
 ### Feel free to reach out for feedback, ideas, or collaboration:
 - LinkedIn: [www.linkedin.com/in/aditya-agarwal-39a350298]
-- Email: [adityaworkspace0539@gmail.com]
+- Email: [adityaworkspace0539@gmail.com] -->
 
 
