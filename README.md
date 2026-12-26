@@ -139,10 +139,10 @@ Mean Latency:          5.3 ms
 
 ---
 
-## 📄 License
+<!-- ## 📄 License
 ### MIT © Aditya Agarwal – IIT Patna
 
----
+--- -->
 
 <!-- ## 💌 Contact
 ### Feel free to reach out for feedback, ideas, or collaboration:
